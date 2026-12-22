@@ -40,4 +40,4 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: [open an issue](https://github.com/Mohd-Aflah/product-scanner-app/issues) on this repository.
+Questions about this policy: [open an issue](https://github.com/Mohd-Aflah/Product-Scanner-Showcase/issues) on this repository.
