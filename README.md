@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Google Play:</b> coming soon &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy policy</a>
+  <a href="../../releases/latest"><b>Download the Android app (APK)</b></a> &nbsp;·&nbsp; <b>Google Play:</b> coming soon &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy policy</a>
 </p>
 
 ---
@@ -28,9 +28,25 @@
 - **Stock In.** Scan deliveries to add stock in bulk.
 - **Products.** Prices with VAT, margin, low-stock alerts, categories, search, filters and sorting.
 - **Sales history.** Daily totals and profit, invoice details, and void (returns items to stock).
+- **Smart Reorder.** Suggests what to buy, and how much, from your last 30 days of sales.
+- **Ask Your Shop.** Ask "What sold best this week?", "Who owes me money?" or "Anything unusual?" and get the answer from your own records. An optional open-source AI model (491 MB) runs on the phone itself, so questions never leave it.
+- **Reports and credit book.** Sales, profit, VAT and best sellers, and who owes you money.
+- **Backup.** Save everything to one file and restore it on another phone.
 - **Excel.** Export products and sales to .xlsx and import from any spreadsheet with recognisable column names.
 - **Private by design.** Works fully offline. Your data stays on your phone: no account, no ads, no tracking.
 - **Light and dark themes**, adjustable text size, and updates delivered automatically.
+
+## Install
+
+1. On your Android phone, open the [latest release](../../releases/latest) and download **Product-Scanner-1.2.0.apk**. If the phone says it is not compatible, use the **32bit-older-phones** file.
+2. Open the file. If Android asks, allow your browser to install apps.
+3. Open Product Scanner and add your first product.
+
+Needs Android 7.0 or newer. The Google Play version will be signed differently, so to switch to it later, make a backup in the app, uninstall this version, install from Google Play and restore the backup.
+
+## Built with
+
+React Native, Expo and TypeScript, SQLite for on-device storage, llama.cpp with Qwen2.5 0.5B for the optional on-device AI, and EAS Update for automatic updates.
 
 ## Screenshots
 
