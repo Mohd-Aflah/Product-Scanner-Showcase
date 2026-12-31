@@ -12,6 +12,10 @@
   <a href="../../releases/latest"><b>Download the Android app (APK)</b></a> &nbsp;·&nbsp; <b>Google Play:</b> coming soon &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy policy</a>
 </p>
 
+<p align="center">
+  The app's source code is private; this repository holds only its public page.
+</p>
+
 ---
 
 <p align="center">
@@ -52,11 +56,11 @@ React Native, Expo and TypeScript, SQLite for on-device storage, llama.cpp with 
 
 | Dashboard | Products | Product |
 | :---: | :---: | :---: |
-| <img src="screenshots/01-dashboard.png" width="220" /> | <img src="screenshots/02-products.png" width="220" /> | <img src="screenshots/03-product-details.png" width="220" /> |
+| <img src="screenshots/01-dashboard.png" width="220" alt="Dashboard" /> | <img src="screenshots/02-products.png" width="220" alt="Products" /> | <img src="screenshots/03-product-details.png" width="220" alt="Product details" /> |
 | **New sale** | **Sales history** | **Invoice** |
-| <img src="screenshots/04-new-sale.png" width="220" /> | <img src="screenshots/05-sales-history.png" width="220" /> | <img src="screenshots/06-invoice.png" width="220" /> |
+| <img src="screenshots/04-new-sale.png" width="220" alt="New sale" /> | <img src="screenshots/05-sales-history.png" width="220" alt="Sales history" /> | <img src="screenshots/06-invoice.png" width="220" alt="Invoice" /> |
 | **Settings** | **Dark mode** | |
-| <img src="screenshots/07-settings.png" width="220" /> | <img src="screenshots/08-dashboard-dark.png" width="220" /> | |
+| <img src="screenshots/07-settings.png" width="220" alt="Settings" /> | <img src="screenshots/08-dashboard-dark.png" width="220" alt="Dashboard in dark mode" /> | |
 
 ## Support
 
